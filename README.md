@@ -99,9 +99,8 @@ Add screenshots after running the app (`docs/screenshots/board.png`, `drawer-ai.
 > **Complete this section yourself before submitting.** It must describe how *you* actually used the Code0 VS Code extension, what you verified independently and what the outcome was. The reviewers evaluate this and your ability to explain the code. See `docs/CODE0_LOG.md` for a template and suggested activities.
 
 **Overview:** _Write 3-4 sentences: how you used Code0 across the project (understanding, generating, debugging, refactoring, testing)._
-
 | # | Task | How Code0 helped | What I verified independently | Outcome |
 | --- | --- | --- | --- | --- |
-| 1 | _e.g. Understanding the ownership-scoping logic in `applicationController.js`_ | _..._ | _..._ | _..._ |
-| 2 | _..._ | _..._ | _..._ | _..._ |
-| 3 | _..._ | _..._ | _..._ | _..._ |
+| 1 | Understanding how a request flows from `applicationRoutes.js` to MongoDB and how users only see their own applications | I asked Code0 to explain the flow. It [describe in one line what it said: route, auth middleware, validation, controller, model] | I opened `applicationController.js` and confirmed every query filters by `user: req.user.id`. [Add anything Code0 missed or got wrong.] | I can now explain the full request flow and the ownership check in my own words |
+| 2 | Fixing the detail drawer so long AI insights can be scrolled | Code0 proposed a CSS edit in `styles.css` that set the overlay to screen height (`100dvh`) and put the drawer in a grid row, so the header and tabs stay fixed | I read the diff before approving it, then ran Analyse in the browser and scrolled the drawer. [Say whether it worked, or what follow-up fix you needed.] | [For example: "Scrolling works and the header stays fixed", plus any change you made yourself] |
+| 3 | Adding an optional `interviewDate` field to applications (model, validation, form, card) | [Write after you do it: what Code0 changed, in which files] | [For example: saved a date, refreshed to confirm it persisted in MongoDB, ran `npm test`] | [Result, and anything you rejected or changed] |
